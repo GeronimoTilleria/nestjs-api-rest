@@ -1,0 +1,7 @@
+PORT=3000
+
+
+DB_PORT=5433
+DB_USERNAME=nest
+DB_PASSWORD=nestpassword
+DB_NAME=crudtypeormdb
